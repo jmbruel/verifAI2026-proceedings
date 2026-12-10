@@ -4,8 +4,7 @@ This table is the single source of truth for per-paper production status. Update
 
 | # | Sub. ID | Title | Authors | Camera-Ready Received | Source Files Received | Page Count | Licence-to-Publish Signed | Compliance Check | Compilation Status |
 |---|---------|-------|---------|----------------------|----------------------|------------|--------------------------|------------------|--------------------|
-| 1 | 1992 | From Verification to Herding: Exploiting Software's Sparsity of Influence | Tim Menzies and Kishan Kumar Ganguly | 2026-11-25 | 2026-11-25 | 14 | No | Fail | OK |
-> **Failure note (#1):** CR-4: LTP file (`Licence_1992-MenziesGanguly.pdf`) is unsigned — the "Signed for and on behalf of the Author" box on page 5 is blank (wet/handwritten signature required by Springer). Minor LTP typos: `TTim Menzies` on p. 5; `Workshp`, `Betrand Meyer`, and `(LNS)` on p. 1.
+| 1 | 1992 | From Verification to Herding: Exploiting Software's Sparsity of Influence | Tim Menzies and Kishan Kumar Ganguly | 2026-11-25 | 2026-11-25 | 14 | 2026-11-20 | Pass | OK |
 | 2 | 3744 | Abductive Vibe Coding (Extended Abstract) | Logan Murphy, Aren A. Babikian and Marsha Chechik | 2026-11-24 | 2026-11-24 | 11 | 2026-11-23 | Pass | OK |
 | 3 | 7252 | Do AI models help produce verified bug fixes? | Li Huang, Ilgiz Mustafin, Marco Piccioni, Alessandro Schena, Reto Weber and Bertrand Meyer | 2026-11-23 | 2026-11-23 | 20 | 2026-11-22 | Pass | OK |
 | 4 | 1613 | Modeling and Analysis of Non-Deterministic Executions of LLM-Based Agents via Finite Automata | Armel Fedoung Sanou, Fabrice Mourlin and Youakim Badr | 2026-11-20 | 2026-11-20 | 20 | 2026-11-17 | Pass | OK |
@@ -16,10 +15,8 @@ This table is the single source of truth for per-paper production status. Update
 | 8 | 5640 | Neuroforger: certified violation witnesses for smart contracts verification via LLMs | Massimo Bartoletti and Enrico Lipparini | 2026-11-23 | 2026-11-23 | 20 | 2026-11-24 | Pass | OK |
 | 9 | 9569 | Diversifying to Verify: When Task-Equivalent Programs Differ in Verifiability | Shirley Yu and Ruben Martins | 2026-11-22 | 2026-11-22 | 20 | 2026-11-20 | Pass | OK |
 > **Note (#9):** Minor: LTP left Volume, Editors, and Series as `Click here to enter text.`.
-| 10 | 4668 | Trustworthy Machine Learning Across the Lifecycle: A Synthesis of Current Methods | Leonel Gamvou Tak-lai, Jonathan Roy, Sylvain Hallé and Fehmi Jaafar | 2026-11-20 | 2026-11-20 | 19 | 2026-11-17 | Fail | OK |
-> **Failure note (#10):** CR-5: Missing "Disclosure of Interests" section. Also missing corresponding-author email in paper header (Springer Sect. 5.5).
-| 11 | 5808 | Checking GenAI with Formal Methods: Trust in Program Code Producing Tool Chains and an Empirical Analysis with Dafny | Liam O'Reilly, Filippos Pantekis, Markus Roggenbach and Mukesh Tiwari | 2026-11-24 | 2026-11-24 | 20 | 2026-11-24 | Fail | OK |
-> **Failure note (#11):** CR-5: Missing "Disclosure of Interests" section. Also missing corresponding-author email (`M.Roggenbach@swansea.ac.uk`) in paper header (Springer Sect. 5.5).
+| 10 | 4668 | Trustworthy Machine Learning Across the Lifecycle: A Synthesis of Current Methods | Leonel Gamvou Tak-lai, Jonathan Roy, Sylvain Hallé and Fehmi Jaafar | 2026-11-30 | 2026-11-30 | 19 | 2026-11-17 | Pass | OK |
+| 11 | 5808 | Checking GenAI with Formal Methods: Trust in Program Code Producing Tool Chains and an Empirical Analysis with Dafny | Liam O'Reilly, Filippos Pantekis, Markus Roggenbach and Mukesh Tiwari | 2026-11-27 | 2026-11-27 | 20 | 2026-11-24 | Pass | OK |
 | 12 | 8595 | Adaptive Random Testing of Online Machine Learning Programs: Application to Opportunistic Software Composition | Maxence Demougeot, Sylvie Trouilhet and Jean-Paul Arcangeli | 2026-11-26 | 2026-11-26 | 18 | 2026-11-25 | Pass | OK |
 | 13 | 4215 | SecretFan: Synthesizing Realistic Data without Breaking Privacy | Laura Plein, Alexi Turcotte, Arina Hallemans and Andreas Zeller | 2026-11-24 | 2026-11-24 | 19 | 2026-11-18 | Pass | OK |
 | 14 | 6194 | AI-augmented MBSE: from Vibe-modeling towards assisted Verification and Validation | Anca-Miruna Constantin, Christian Koumlah Mbey, Ileana Ober and Iulian Ober | 2026-11-24 | 2026-11-24 | 7 | 2026-11-20 | Pass | OK |
@@ -28,8 +25,7 @@ This table is the single source of truth for per-paper production status. Update
 | 17 | 8405 | Validating Multi-Model AI-Generated Acceptance Criteria in Requirements Engineering | Mateen Ahmed Abbasi, Petri Ihantola, Tommi Mikkonen and Niko Mäkitalo | 2026-11-24 | 2026-11-24 | 16 | 2026-11-18 | Pass | OK |
 | 18 | 9130 | Co-Evolutionary Challenges: When Software Engineering Meets Artificial Intelligence | Maha Moujahed, Maxence Demougeot, Mohamed Mahdi, Maryam Assmar, Alain Giorgetti, Gabriela Gonzalez-Saez, Nicolas Hili, Yves Ledru, Meriem Ouederni and Sylvie Trouilhet | 2026-11-24 | 2026-11-24 | 20 | 2026-11-20 | Pass | OK |
 | 19 | 9536 | ReqFusion: A Multi-Provider Framework for Automated PEGS Analysis Across Software Domains | Muhammad Khalid, Manuel Oriol and Yilmaz Uygun | 2026-11-23 | 2026-11-23 | 18 | 2026-11-25 | Pass | OK |
-| 20 | 6273 | Towards an Evaluation of LLM's Prior Knowledge for Test Case Generation | Gabriela Gonzalez-Saez, Yves Ledru and Nicolas Hili | 2026-11-22 | 2026-11-22 | 5 | 2026-11-22 | Fail | OK |
-> **Failure note (#20):** CR-1: 5 pages (below Springer 6-page short-paper guideline; meets ≥ 4-page indexing minimum). CR-5: Missing "Disclosure of Interests" section. Minor: LTP left Volume/Editors blank.
+| 20 | 6273 | Towards an Evaluation of LLM's Prior Knowledge for Test Case Generation | Gabriela Gonzalez-Saez, Yves Ledru and Nicolas Hili | 2026-11-30 | 2026-11-30 | 6 | 2026-11-22 | Pass | OK |
 | 21 | 2745 | A Typed Intermediate Representation for Neurosymbolic Formalization and Verification of Stock Index Methodologies | Dmitrii Zorin | 2026-11-21 | 2026-11-21 | 8 | 2026-11-19 | Pass | OK |
 | 22 | 3747 | Automated evaluation of test requirements generation with LLMs | Dorine Tabary, Éléa Jacquin, Fabrice Bouquet and Frédéric Dadeau | 2026-11-24 | 2026-11-24 | 11 | 2026-11-24 | Pass | OK |
 | 23 | 5626 | Learning-Infused Formal Reasoning: From Contract Synthesis to Artifact Reuse and Formal Semantics | Arshad Beg, Diarmuid O'Donoghue and Rosemary Monahan | 2026-11-24 | 2026-11-24 | 16 | 2026-11-16 | Pass | OK |

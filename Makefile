@@ -53,7 +53,8 @@ paper:
 		main=$$(python3 -c 'import os, re, sys; root=sys.argv[1]; cands=[]; \
 			[cands.append(os.path.relpath(os.path.join(dp,fn), root)) \
 			 for dp,_,fns in os.walk(root) for fn in sorted(fns) \
-			 if fn.endswith(".tex") and "\\begin{document}" in open(os.path.join(dp,fn), errors="ignore").read() \
+			 if fn.endswith(".tex") and not fn.endswith(".inc.tex") \
+			 and ("\\begin{document}" in open(os.path.join(dp,fn), errors="ignore").read() or "\\input{preamble.inc" in open(os.path.join(dp,fn), errors="ignore").read()) \
 			 and not re.search(r"\\documentclass(?:\[[^\]]*\])?\{standalone\}", open(os.path.join(dp,fn), errors="ignore").read())]; \
 			cands.sort(key=lambda p: (p.count(os.sep), 0 if os.path.basename(p)=="main.tex" else 1, p)); \
 			print(cands[0] if cands else "")' "$(DIR)"); \
