@@ -4,7 +4,7 @@ This table is the single source of truth for per-paper production status. Update
 
 | # | Sub. ID | Title | Authors | Camera-Ready Received | Source Files Received | Page Count | Licence-to-Publish Signed | Compliance Check | Compilation Status |
 |---|---------|-------|---------|----------------------|----------------------|------------|--------------------------|------------------|--------------------|
-| 1 | 1992 | From Verification to Herding: Exploiting Software's Sparsity of Influence | Tim Menzies and Kishan Kumar Ganguly | 2026-11-25 | 2026-11-25 | 14 | 2026-11-20 | Pass | OK |
+| 1 | 1992 | From Verification to Herding: Exploiting Software's Sparsity of Influence | Tim Menzies and Kishan Kumar Ganguly | 2026-12-18 | 2026-12-18 | 14 | 2026-11-20 | Pass | OK |
 | 2 | 3744 | Abductive Vibe Coding (Extended Abstract) | Logan Murphy, Aren A. Babikian and Marsha Chechik | 2026-11-24 | 2026-11-24 | 11 | 2026-11-23 | Pass | OK |
 | 3 | 7252 | Do AI models help produce verified bug fixes? | Li Huang, Ilgiz Mustafin, Marco Piccioni, Alessandro Schena, Reto Weber and Bertrand Meyer | 2026-11-23 | 2026-11-23 | 20 | 2026-11-22 | Pass | OK |
 | 4 | 1613 | Modeling and Analysis of Non-Deterministic Executions of LLM-Based Agents via Finite Automata | Armel Fedoung Sanou, Fabrice Mourlin and Youakim Badr | 2026-11-20 | 2026-11-20 | 20 | 2026-11-17 | Pass | OK |
