@@ -11,12 +11,13 @@
 #   make papers                        -- compile all LaTeX papers found under papers/*/
 #   make proceedings                   -- assemble proceedings.pdf via pdfpages
 #   make dashboard                     -- generate tracking/dashboard.html from tracking & ToC files
+#   make package                       -- update toc.csv pagination and build dist/17411.zip + dist/17411-pdfs/
 #   make clean                         -- remove root and front-matter LaTeX build artefacts
 #   make clean-papers                  -- remove LaTeX build artefacts inside papers/*/
 
 PDFLATEX := pdflatex -interaction=nonstopmode -halt-on-error
 
-.PHONY: help front-matter paper papers proceedings dashboard clean clean-papers
+.PHONY: help front-matter paper papers proceedings dashboard package clean clean-papers
 
 ## Default target: print usage
 help:
@@ -106,6 +107,10 @@ proceedings:
 ## Generate the self-contained interactive status dashboard from tracking/ and submission/.
 dashboard:
 	python3 scripts/build_dashboard.py
+
+## Populate submission/toc.csv Starting Pages & Folder Numbers and build dist/17411.zip + dist/17411-pdfs/.
+package:
+	python3 scripts/package_springer.py
 
 ## Remove LaTeX build artefacts from the workspace root and from front-matter/.
 clean:

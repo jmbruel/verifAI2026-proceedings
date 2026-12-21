@@ -1,25 +1,25 @@
 Part Titles,Starting Page,Paper Title,Authors,Corresponding Author Name,Corresponding Author Email,Submission Folder Number
-Full Papers,,From Verification to Herding: Exploiting Software's Sparsity of Influence,"Tim Menzies, Kishan Kumar Ganguly",Tim Menzies,timm@ieee.org,
-Full Papers,,Do AI models help produce verified bug fixes?,"Li Huang, Ilgiz Mustafin, Marco Piccioni, Alessandro Schena, Reto Weber, Bertrand Meyer",Li Huang,lihuang@constructor.university,
-Full Papers,,Modeling and Analysis of Non-Deterministic Executions of LLM-Based Agents via Finite Automata,"Armel Fedoung Sanou, Fabrice Mourlin, Youakim Badr",Armel Fedoung Sanou,armel.fedoung-sanou@u-pec.fr,
-Full Papers,,Formalizing and validating properties in Asmeta with Large Language Models,"Andrea Bombarda, Silvia Bonfanti, Angelo Gargantini, Nico Pellegrinelli",Nico Pellegrinelli,nico.pellegrinelli@unibg.it,
-Full Papers,,Automatic Generation of Executable Script from MBT Scenario,"Jessy Colonval, Fabrice Bouquet, Louis Lefèvre, Antoine Perrotin, Éléa Jacquin, Antoine Chevrot, Frédéric Dadeau",Jessy Colonval,jessy.colonval@gmail.com,
-Full Papers,,Large Language Models and Language Server Protocol: a match made in context,"Alessandro Schena, Ilgiz Mustafin, Julia Kotovich",Ilgiz Mustafin,research@imustafin.tatar,
-Full Papers,,Neuroforger: certified violation witnesses for smart contracts verification via LLMs,"Massimo Bartoletti, Enrico Lipparini",Enrico Lipparini,enrico.lipparini@unica.it,
-Full Papers,,Diversifying to Verify: When Task-Equivalent Programs Differ in Verifiability,"Shirley Yu, Ruben Martins",Ruben Martins,rubenm@andrew.cmu.edu,
-Full Papers,,Trustworthy Machine Learning Across the Lifecycle: A Synthesis of Current Methods,"Leonel Gamvou Tak-lai, Jonathan Roy, Sylvain Hallé, Fehmi Jaafar",Sylvain Hallé,shalle@acm.org,
-Full Papers,,Checking GenAI with Formal Methods: Trust in Program Code Producing Tool Chains and an Empirical Analysis with Dafny,"Liam O'Reilly, Filippos Pantekis, Markus Roggenbach, Mukesh Tiwari",Markus Roggenbach,M.Roggenbach@swansea.ac.uk,
-Full Papers,,Adaptive Random Testing of Online Machine Learning Programs: Application to Opportunistic Software Composition,"Maxence Demougeot, Sylvie Trouilhet, Jean-Paul Arcangeli",Maxence Demougeot,Maxence.Demougeot@irit.fr,
-Full Papers,,SecretFan: Synthesizing Realistic Data without Breaking Privacy,"Laura Plein, Alexi Turcotte, Arina Hallemans, Andreas Zeller",Laura Plein,laura.plein@cispa.de,
-Full Papers,,Comparison Operators for Improved Verified Constraint Satisfaction in Differentiable Logics,"Thomas Flinkow, Rosemary Monahan",Thomas Flinkow,thomas.flinkow@mu.ie,
-Full Papers,,AgenTiFy: Probabilistic Behavior Synthesis with Language Models for Autonomous Vehicle Testing,"Sol Zilberman, Betty H.C. Cheng",Betty H.C. Cheng,chengb@msu.edu,
-Full Papers,,Validating Multi-Model AI-Generated Acceptance Criteria in Requirements Engineering,"Mateen Ahmed Abbasi, Petri Ihantola, Tommi Mikkonen, Niko Mäkitalo",Mateen Ahmed Abbasi,mateen.a.abbasi@jyu.fi,
-Full Papers,,Co-Evolutionary Challenges: When Software Engineering Meets Artificial Intelligence,"Maha Moujahed, Maxence Demougeot, Mohamed Mahdi, Maryam Assmar, Alain Giorgetti, Gabriela Gonzalez-Saez, Nicolas Hili, Yves Ledru, Meriem Ouederni, Sylvie Trouilhet",Alain Giorgetti,alain.giorgetti@femto-st.fr,
-Full Papers,,ReqFusion: A Multi-Provider Framework for Automated PEGS Analysis Across Software Domains,"Muhammad Khalid, Manuel Oriol, Yilmaz Uygun",Muhammad Khalid,mukhalid@constructor.university,
-Full Papers,,Learning-Infused Formal Reasoning: From Contract Synthesis to Artifact Reuse and Formal Semantics,"Arshad Beg, Diarmuid O'Donoghue, Rosemary Monahan",Arshad Beg,arshad.beg@mu.ie,
-Full Papers,,VERIFAI Energy Management Systems,"Maha Moujahed, Souheil El Alimi, Meriem Ouederni",Meriem Ouederni,meriem.ouederni@toulouse-inp.fr,
-Short Papers,,Abductive Vibe Coding (Extended Abstract),"Logan Murphy, Aren A. Babikian, Marsha Chechik",Logan Murphy,lmurphy@cs.toronto.edu,
-Short Papers,,AI-augmented MBSE: from Vibe-modeling towards assisted Verification and Validation,"Anca-Miruna Constantin, Christian Koumlah Mbey, Ileana Ober, Iulian Ober",Iulian Ober,iulian.ober@isae-supaero.fr,
-Short Papers,,Towards an Evaluation of LLM's Prior Knowledge for Test Case Generation,"Gabriela Gonzalez-Saez, Yves Ledru, Nicolas Hili",Gabriela Gonzalez-Saez,gabriela-nicole.gonzalez-saez@univ-grenoble-alpes.fr,
-Short Papers,,A Typed Intermediate Representation for Neurosymbolic Formalization and Verification of Stock Index Methodologies,Dmitrii Zorin,Dmitrii Zorin,qoozord@gmail.com,
-Short Papers,,Automated evaluation of test requirements generation with LLMs,"Dorine Tabary, Éléa Jacquin, Fabrice Bouquet, Frédéric Dadeau",Éléa Jacquin,elea.jacquin@femto-st.fr,
+Full Papers,3,From Verification to Herding: Exploiting Software's Sparsity of Influence,"Tim Menzies, Kishan Kumar Ganguly",Tim Menzies,timm@ieee.org,174110003
+Full Papers,17,Do AI models help produce verified bug fixes?,"Li Huang, Ilgiz Mustafin, Marco Piccioni, Alessandro Schena, Reto Weber, Bertrand Meyer",Li Huang,lihuang@constructor.university,174110017
+Full Papers,37,Modeling and Analysis of Non-Deterministic Executions of LLM-Based Agents via Finite Automata,"Armel Fedoung Sanou, Fabrice Mourlin, Youakim Badr",Armel Fedoung Sanou,armel.fedoung-sanou@u-pec.fr,174110037
+Full Papers,57,Formalizing and validating properties in Asmeta with Large Language Models,"Andrea Bombarda, Silvia Bonfanti, Angelo Gargantini, Nico Pellegrinelli",Nico Pellegrinelli,nico.pellegrinelli@unibg.it,174110057
+Full Papers,77,Automatic Generation of Executable Script from MBT Scenario,"Jessy Colonval, Fabrice Bouquet, Louis Lefèvre, Antoine Perrotin, Éléa Jacquin, Antoine Chevrot, Frédéric Dadeau",Jessy Colonval,jessy.colonval@gmail.com,174110077
+Full Papers,91,Large Language Models and Language Server Protocol: a match made in context,"Alessandro Schena, Ilgiz Mustafin, Julia Kotovich",Ilgiz Mustafin,research@imustafin.tatar,174110091
+Full Papers,108,Neuroforger: certified violation witnesses for smart contracts verification via LLMs,"Massimo Bartoletti, Enrico Lipparini",Enrico Lipparini,enrico.lipparini@unica.it,174110108
+Full Papers,128,Diversifying to Verify: When Task-Equivalent Programs Differ in Verifiability,"Shirley Yu, Ruben Martins",Ruben Martins,rubenm@andrew.cmu.edu,174110128
+Full Papers,148,Trustworthy Machine Learning Across the Lifecycle: A Synthesis of Current Methods,"Leonel Gamvou Tak-lai, Jonathan Roy, Sylvain Hallé, Fehmi Jaafar",Sylvain Hallé,shalle@acm.org,174110148
+Full Papers,167,Checking GenAI with Formal Methods: Trust in Program Code Producing Tool Chains and an Empirical Analysis with Dafny,"Liam O'Reilly, Filippos Pantekis, Markus Roggenbach, Mukesh Tiwari",Markus Roggenbach,M.Roggenbach@swansea.ac.uk,174110167
+Full Papers,187,Adaptive Random Testing of Online Machine Learning Programs: Application to Opportunistic Software Composition,"Maxence Demougeot, Sylvie Trouilhet, Jean-Paul Arcangeli",Maxence Demougeot,Maxence.Demougeot@irit.fr,174110187
+Full Papers,205,SecretFan: Synthesizing Realistic Data without Breaking Privacy,"Laura Plein, Alexi Turcotte, Arina Hallemans, Andreas Zeller",Laura Plein,laura.plein@cispa.de,174110205
+Full Papers,224,Comparison Operators for Improved Verified Constraint Satisfaction in Differentiable Logics,"Thomas Flinkow, Rosemary Monahan",Thomas Flinkow,thomas.flinkow@mu.ie,174110224
+Full Papers,241,AgenTiFy: Probabilistic Behavior Synthesis with Language Models for Autonomous Vehicle Testing,"Sol Zilberman, Betty H.C. Cheng",Betty H.C. Cheng,chengb@msu.edu,174110241
+Full Papers,259,Validating Multi-Model AI-Generated Acceptance Criteria in Requirements Engineering,"Mateen Ahmed Abbasi, Petri Ihantola, Tommi Mikkonen, Niko Mäkitalo",Mateen Ahmed Abbasi,mateen.a.abbasi@jyu.fi,174110259
+Full Papers,275,Co-Evolutionary Challenges: When Software Engineering Meets Artificial Intelligence,"Maha Moujahed, Maxence Demougeot, Mohamed Mahdi, Maryam Assmar, Alain Giorgetti, Gabriela Gonzalez-Saez, Nicolas Hili, Yves Ledru, Meriem Ouederni, Sylvie Trouilhet",Alain Giorgetti,alain.giorgetti@femto-st.fr,174110275
+Full Papers,295,ReqFusion: A Multi-Provider Framework for Automated PEGS Analysis Across Software Domains,"Muhammad Khalid, Manuel Oriol, Yilmaz Uygun",Muhammad Khalid,mukhalid@constructor.university,174110295
+Full Papers,313,Learning-Infused Formal Reasoning: From Contract Synthesis to Artifact Reuse and Formal Semantics,"Arshad Beg, Diarmuid O'Donoghue, Rosemary Monahan",Arshad Beg,arshad.beg@mu.ie,174110313
+Full Papers,329,VERIFAI Energy Management Systems,"Maha Moujahed, Souheil El Alimi, Meriem Ouederni",Meriem Ouederni,meriem.ouederni@toulouse-inp.fr,174110329
+Short Papers,351,Abductive Vibe Coding (Extended Abstract),"Logan Murphy, Aren A. Babikian, Marsha Chechik",Logan Murphy,lmurphy@cs.toronto.edu,174110351
+Short Papers,362,AI-augmented MBSE: from Vibe-modeling towards assisted Verification and Validation,"Anca-Miruna Constantin, Christian Koumlah Mbey, Ileana Ober, Iulian Ober",Iulian Ober,iulian.ober@isae-supaero.fr,174110362
+Short Papers,369,Towards an Evaluation of LLM's Prior Knowledge for Test Case Generation,"Gabriela Gonzalez-Saez, Yves Ledru, Nicolas Hili",Gabriela Gonzalez-Saez,gabriela-nicole.gonzalez-saez@univ-grenoble-alpes.fr,174110369
+Short Papers,375,A Typed Intermediate Representation for Neurosymbolic Formalization and Verification of Stock Index Methodologies,Dmitrii Zorin,Dmitrii Zorin,qoozord@gmail.com,174110375
+Short Papers,383,Automated evaluation of test requirements generation with LLMs,"Dorine Tabary, Éléa Jacquin, Fabrice Bouquet, Frédéric Dadeau",Éléa Jacquin,elea.jacquin@femto-st.fr,174110383

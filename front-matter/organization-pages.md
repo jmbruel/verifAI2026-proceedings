@@ -20,7 +20,7 @@
 - Sophie Ebersold, University of Toulouse, France
 - Angelo Gargantini, University of Bergamo, Italy
 - Li Huang, Constructor Institute of Technology, Switzerland
-- Mikoláš Janota, Czech Technical University in Prague, Czech Republic
+- Mikoláš Janota, Czech Tech. University in Prague, Czech Republic
 - Guy Katz, Hebrew University, Israel
 - Atif Mashkoor, Johannes Kepler University, Austria
 - Tim Menzies, North Carolina State University, USA
@@ -40,12 +40,13 @@
 ## Organizing Committee
 
 - Jean-Michel Bruel, University of Toulouse, France
+- Annie Meyer, LASER Foundation, Switzerland
 - Bertrand Meyer, Eiffel Software, USA/Switzerland
-- [PLACEHOLDER — add any additional local organizers from LASER Center Villebrumier, or remove this line]
+- Marco Piccioni, LASER Foundation, Switzerland
 
-## Additional Reviewers
+<!-- ## Additional Reviewers
 
-- [PLACEHOLDER — Name (export alphabetical list by surname from EasyChair, or remove section if none)]
+- [PLACEHOLDER — Name (export alphabetical list by surname from EasyChair, or remove section if none)] -->
 
 <!--
 EDITORIAL NOTES (remove this comment block before submission):
